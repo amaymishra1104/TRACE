@@ -1,0 +1,24 @@
+# TRACE - AI Behavioral Anomaly Detection System
+# Requirements for hackathon demo
+
+# Backend Framework
+fastapi
+uvicorn
+pydantic
+
+# Machine Learning
+scikit-learn
+numpy
+pandas
+
+# Frontend Dashboard
+streamlit
+
+# Visualization
+plotly
+
+# HTTP Client for frontend-backend communication
+requests
+
+# Utilities
+python-dateutil
